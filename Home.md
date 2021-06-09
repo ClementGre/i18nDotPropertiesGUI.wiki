@@ -27,6 +27,13 @@ You can also edit source and alternative translations by clicking on the source/
 
 Don't forget to save frequently (Ctrl/Cmd + S).
 
+### Argument system
+
+Some translations can use arguments. Arguments are just some informations (file name, number...) that can be dynamically changed by the software that use this translation.
+For example, the final sentance ``This event ends in 10 minutes``, would be written as ``This event ends in {0} minutes`` in the translation file, therefore, the number of minute can be edited dynamically by the software.
+
+Arguments are marked as ``{0}``, ``{1}``, ``{2}``, etc...
+
 ### Shortcuts
 
 In the target translation field, you can use some shortcuts to work faster:
