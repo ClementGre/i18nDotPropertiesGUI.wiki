@@ -1,6 +1,7 @@
 <p align="center">
-    <b>Ici, vous allez apprendre à utiliser i18nDotPropertiesGUI en tant qu'utilisateur final, un traducteur.</b>
-    <a href="https://github.com/ClementGre/i18nDotPropertiesGUI/wiki/Home">Read english version.</a>
+  <b>
+    Ici, vous allez apprendre à utiliser i18nDotPropertiesGUI en tant qu'utilisateur final, un traducteur.<br>
+    <a href="https://github.com/ClementGre/i18nDotPropertiesGUI/wiki/Home">Read english version</a>
   </b>
 </p>
 
