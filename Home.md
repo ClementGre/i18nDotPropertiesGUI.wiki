@@ -1,5 +1,8 @@
 <p align="center">
-  <b>Here, you will learn how to use i18nDotPropertiesGUI as a end user, a translator.</b>
+  <b>
+    Here, you will learn how to use i18nDotPropertiesGUI as a end user, a translator.<br>
+    <a href="https://github.com/ClementGre/i18nDotPropertiesGUI/wiki/Home-French">Voir le wiki en version française.</a>
+  </b>
 </p>
 
 ## First step: download the app
